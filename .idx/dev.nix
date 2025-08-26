@@ -2,8 +2,8 @@
 # see: https://developers.google.com/idx/guides/customize-idx-env
 { pkgs, ... }: {
   # Which nixpkgs channel to use.
-  channel = "stable-25.05";
-  # channel = "unstable";
+  # channel = "stable-25.05";
+  channel = "unstable";
   
   # Use https://search.nixos.org/packages to find packages
   packages = [
@@ -19,9 +19,9 @@
     pkgs.gh
     pkgs.go
     pkgs.idutils
-    pkgs.python312
-    pkgs.python312Packages.pip
-    pkgs.python312Packages.google-ai-generativelanguage
+    # pkgs.python312
+    # pkgs.python312Packages.pip
+    # pkgs.python312Packages.google-ai-generativelanguage
     # pkgs.python312Packages.tkinter
     pkgs.nodejs_22
     # pkgs.starship
